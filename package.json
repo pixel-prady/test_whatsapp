@@ -1,0 +1,28 @@
+{
+  "name": "test_whatsapp",
+  "version": "1.0.0",
+  "description": "testing code ",
+  "keywords": [
+    "test"
+  ],
+  "homepage": "https://github.com/pixel-prady/test_whatsapp#readme",
+  "bugs": {
+    "url": "https://github.com/pixel-prady/test_whatsapp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pixel-prady/test_whatsapp.git"
+  },
+  "license": "ISC",
+  "author": "pradhuman",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
